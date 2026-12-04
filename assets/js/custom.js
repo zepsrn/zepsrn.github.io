@@ -230,7 +230,7 @@ function updateStatistics() {
   const percentage = Math.round((completed / skills.length) * 100);
 
   document.getElementById("totalSkills").textContent = skills.length;
-  document.getElementById("completedSkills").textContent = completed;
+  document.getElementById("completedCount").textContent = completed;
   document.getElementById("completionRate").textContent = percentage + "%";
 }
 
